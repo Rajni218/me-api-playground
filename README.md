@@ -34,5 +34,5 @@ Full Stack Web Developer (MERN Stack + DSA in C++)
 
 ---
 
-## 🧱 Architecture
+
 
